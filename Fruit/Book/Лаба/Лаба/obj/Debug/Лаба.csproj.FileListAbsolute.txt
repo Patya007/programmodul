@@ -1,0 +1,10 @@
+D:\Book\Лаба\Лаба\bin\Debug\Лаба.exe.config
+D:\Book\Лаба\Лаба\bin\Debug\Лаба.exe
+D:\Book\Лаба\Лаба\bin\Debug\Лаба.pdb
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.csproj.AssemblyReference.cache
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.Form1.resources
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.Properties.Resources.resources
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.csproj.GenerateResource.cache
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.csproj.CoreCompileInputs.cache
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.exe
+D:\Book\Лаба\Лаба\obj\Debug\Лаба.pdb

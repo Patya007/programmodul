@@ -1,0 +1,10 @@
+D:\Fruit\Mause\Mause\bin\Debug\Mause.exe.config
+D:\Fruit\Mause\Mause\bin\Debug\Mause.exe
+D:\Fruit\Mause\Mause\bin\Debug\Mause.pdb
+D:\Fruit\Mause\Mause\obj\Debug\Mause.csproj.AssemblyReference.cache
+D:\Fruit\Mause\Mause\obj\Debug\Mause.Form1.resources
+D:\Fruit\Mause\Mause\obj\Debug\Mause.Properties.Resources.resources
+D:\Fruit\Mause\Mause\obj\Debug\Mause.csproj.GenerateResource.cache
+D:\Fruit\Mause\Mause\obj\Debug\Mause.csproj.CoreCompileInputs.cache
+D:\Fruit\Mause\Mause\obj\Debug\Mause.exe
+D:\Fruit\Mause\Mause\obj\Debug\Mause.pdb

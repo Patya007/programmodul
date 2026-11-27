@@ -1,0 +1,10 @@
+D:\Book\акума\акума\bin\Debug\акума.exe.config
+D:\Book\акума\акума\bin\Debug\акума.exe
+D:\Book\акума\акума\bin\Debug\акума.pdb
+D:\Book\акума\акума\obj\Debug\акума.csproj.AssemblyReference.cache
+D:\Book\акума\акума\obj\Debug\акума.Form1.resources
+D:\Book\акума\акума\obj\Debug\акума.Properties.Resources.resources
+D:\Book\акума\акума\obj\Debug\акума.csproj.GenerateResource.cache
+D:\Book\акума\акума\obj\Debug\акума.csproj.CoreCompileInputs.cache
+D:\Book\акума\акума\obj\Debug\акума.exe
+D:\Book\акума\акума\obj\Debug\акума.pdb

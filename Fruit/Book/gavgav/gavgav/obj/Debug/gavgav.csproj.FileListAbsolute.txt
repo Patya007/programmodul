@@ -1,0 +1,12 @@
+D:\Book\gavgav\gavgav\bin\Debug\gavgav.exe.config
+D:\Book\gavgav\gavgav\bin\Debug\gavgav.exe
+D:\Book\gavgav\gavgav\bin\Debug\gavgav.pdb
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.csproj.AssemblyReference.cache
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.Properties.Resources.resources
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.csproj.GenerateResource.cache
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.csproj.CoreCompileInputs.cache
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.exe
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.pdb
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.Patya.resources
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.Form1.resources
+D:\Book\gavgav\gavgav\obj\Debug\gavgav.Form2.resources

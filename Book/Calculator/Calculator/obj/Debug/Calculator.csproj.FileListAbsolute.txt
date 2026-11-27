@@ -1,0 +1,5 @@
+D:\Book\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+D:\Book\Calculator\Calculator\obj\Debug\Calculator.CalculatorForm.resources
+D:\Book\Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+D:\Book\Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+D:\Book\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache

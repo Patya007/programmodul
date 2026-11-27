@@ -1,0 +1,11 @@
+D:\Book\Animal\Animal\bin\Debug\Animal.exe.config
+D:\Book\Animal\Animal\bin\Debug\Animal.exe
+D:\Book\Animal\Animal\bin\Debug\Animal.pdb
+D:\Book\Animal\Animal\obj\Debug\Animal.csproj.AssemblyReference.cache
+D:\Book\Animal\Animal\obj\Debug\Animal.Form1.resources
+D:\Book\Animal\Animal\obj\Debug\Animal.Properties.Resources.resources
+D:\Book\Animal\Animal\obj\Debug\Animal.csproj.GenerateResource.cache
+D:\Book\Animal\Animal\obj\Debug\Animal.csproj.CoreCompileInputs.cache
+D:\Book\Animal\Animal\obj\Debug\Animal.exe
+D:\Book\Animal\Animal\obj\Debug\Animal.pdb
+D:\Book\Animal\Animal\obj\Debug\Animal.Form2.resources

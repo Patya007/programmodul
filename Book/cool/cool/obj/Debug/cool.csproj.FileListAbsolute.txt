@@ -1,0 +1,10 @@
+D:\Book\cool\cool\bin\Debug\cool.exe.config
+D:\Book\cool\cool\bin\Debug\cool.exe
+D:\Book\cool\cool\bin\Debug\cool.pdb
+D:\Book\cool\cool\obj\Debug\cool.csproj.AssemblyReference.cache
+D:\Book\cool\cool\obj\Debug\cool.Form1.resources
+D:\Book\cool\cool\obj\Debug\cool.Properties.Resources.resources
+D:\Book\cool\cool\obj\Debug\cool.csproj.GenerateResource.cache
+D:\Book\cool\cool\obj\Debug\cool.csproj.CoreCompileInputs.cache
+D:\Book\cool\cool\obj\Debug\cool.exe
+D:\Book\cool\cool\obj\Debug\cool.pdb
