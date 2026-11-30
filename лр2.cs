@@ -28,15 +28,14 @@ namespace Витамин1
                 Console.WriteLine("Vitamin" + Name + " is being absorbed. Function: " + " + Function);
             }
         }
-        class Vitamin 
+        class VitaminD
         {
         public string source;
         public string benefit;
         public string dosage;
-         public void Take(
-             )    
+            public void Take();
         {
-            Console.WriteLine("Vitamin" + Name + " is being absorbed. Function: " + " + Function);
+             Console.WriteLine("Vitamin" + Name + " is being absorbed. Function: " + " + Function);
         }
         static void Main(string[] args)
         {
