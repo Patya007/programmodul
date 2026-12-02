@@ -39,7 +39,7 @@
             this.btnSpeak.TabIndex = 0;
             this.btnSpeak.Text = "Гавкает";
             this.btnSpeak.UseVisualStyleBackColor = true;
-            this.btnSpeak.Click += new System.EventHandler(this.button1_Click);
+            this.btnSpeak.Click += new System.EventHandler(this.btnSpeak_Click);
             // 
             // Form1
             // 

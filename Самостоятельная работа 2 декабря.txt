@@ -1,0 +1,79 @@
+Отношения между классами
+      -- НАСЛЕДОВАНИЕ--
+class Animal 
+{
+     public string Млекопитающие {get; set;}
+     public string Птица { get; set;}
+}
+
+class Млекопитающие: Animal
+{
+     public string Лиса {get; set;}
+}
+
+class Птица: Animal
+{
+     public string Ласточка {get; set;}
+}
+
+    --АССОЦИАЦИЯ--
+class Animal
+{
+
+}
+
+class Млекапитающие 
+{
+    public Animal Animal
+     {get;set;}
+}
+
+class Птица
+{
+    public Animal Animal
+    {get;set;}
+}
+
+  --АГРЕГАЦИЯ--
+public abstract class Animal
+{}
+
+public class Млекопитающие
+{
+   Animal autoAnimal;
+{
+   public Млекопитающие(Animal animal)
+   {
+        autoAnimal = animal;
+   }
+
+public class Птицы
+{
+   Animal autoAnimal;
+{
+   public Птица (Animal animal)
+   {
+        autoAnimal = animal;
+   }
+}
+
+   --КОМПОЗИЦИЯ--
+public class Animal
+{}
+
+public class Млекопитающие
+{
+    Animal animal;
+    public Млекопитающие()
+{
+   animal = new Animal();
+}
+
+public class Птицы
+{
+    Animal animal;
+    public Птицы()
+{
+   animal = new Animal();
+}
+   
