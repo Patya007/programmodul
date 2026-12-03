@@ -1,0 +1,10 @@
+D:\РАЗРАБОТКА\OCP\OCP\bin\Debug\OCP.exe.config
+D:\РАЗРАБОТКА\OCP\OCP\bin\Debug\OCP.exe
+D:\РАЗРАБОТКА\OCP\OCP\bin\Debug\OCP.pdb
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.csproj.AssemblyReference.cache
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.Form1.resources
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.Properties.Resources.resources
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.csproj.GenerateResource.cache
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.csproj.CoreCompileInputs.cache
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.exe
+D:\РАЗРАБОТКА\OCP\OCP\obj\Debug\OCP.pdb
