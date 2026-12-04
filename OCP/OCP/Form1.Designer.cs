@@ -32,6 +32,7 @@
             this.buttonSword = new System.Windows.Forms.Button();
             this.buttonBow = new System.Windows.Forms.Button();
             this.labelResult = new System.Windows.Forms.Label();
+            this.buttonStaff = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -72,11 +73,22 @@
             this.labelResult.TabIndex = 3;
             this.labelResult.Text = "label2";
             // 
+            // buttonStaff
+            // 
+            this.buttonStaff.Location = new System.Drawing.Point(262, 139);
+            this.buttonStaff.Name = "buttonStaff";
+            this.buttonStaff.Size = new System.Drawing.Size(100, 42);
+            this.buttonStaff.TabIndex = 4;
+            this.buttonStaff.Text = "button1";
+            this.buttonStaff.UseVisualStyleBackColor = true;
+            this.buttonStaff.Click += new System.EventHandler(this.buttonStaff_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.buttonStaff);
             this.Controls.Add(this.labelResult);
             this.Controls.Add(this.buttonBow);
             this.Controls.Add(this.buttonSword);
@@ -94,6 +106,7 @@
         private System.Windows.Forms.Button buttonSword;
         private System.Windows.Forms.Button buttonBow;
         private System.Windows.Forms.Label labelResult;
+        private System.Windows.Forms.Button buttonStaff;
     }
 }
 

@@ -26,5 +26,10 @@ namespace OCP
         {
             labelResult.Text = "Урон:" + battle.CalculateDamage(new Bow());
         }
+
+        private void buttonStaff_Click(object sender, EventArgs e)
+        {
+            labelResult.Text = "Посох:" + battle.CalculateDamage(new Staff());
+        }
     }
 }

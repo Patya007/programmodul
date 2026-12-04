@@ -1,0 +1,10 @@
+D:\РАЗРАБОТКА\LSP\LSP\bin\Debug\LSP.exe.config
+D:\РАЗРАБОТКА\LSP\LSP\bin\Debug\LSP.exe
+D:\РАЗРАБОТКА\LSP\LSP\bin\Debug\LSP.pdb
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.csproj.AssemblyReference.cache
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.Form1.resources
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.Properties.Resources.resources
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.csproj.GenerateResource.cache
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.csproj.CoreCompileInputs.cache
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.exe
+D:\РАЗРАБОТКА\LSP\LSP\obj\Debug\LSP.pdb
